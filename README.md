@@ -15,16 +15,12 @@ Here are some ideas to get you started:
 
 
 <h1 align="center">Hi 👋, I'm Axel Remack</h1>
-<h3 align="center">DevSecOps Engineer - Software Developer</h3>
+<h3 align="center">DevSecOps Engineer</h3>
 <br/>
-
-- 👨‍💻 All of my projects are available at [soon-to-come](soon-to-come)
 
 - 📫 How to reach me 
 	- 	**ax.remack@gmail.com**
 	- 	[LinkedIn Profile](https://www.linkedin.com/in/axel-remack/)
-
-- 📄 Know about my experiences [soon-to-come](soon-to-come)
 
 <br/>
 

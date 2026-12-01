@@ -1,41 +1,31 @@
 <!--
 **axremack/axremack** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
 -->
+```diff
+# CHANGELOG — axrk
+# ✨ Axel Remack · Senior DevSecOps Engineer ✨
+# Clermont-Ferrand 🇫🇷 → Copenhagen 🇩🇰 → Paris 🇫🇷
 
+@@ [Unreleased] @@
++ Paris 🥐
+- Copenhagen
 
-<h1 align="center">Hi 👋, I'm Axel Remack</h1>
-<h3 align="center">DevSecOps Engineer</h3>
-<br/>
+@@ [2.x] Pleo · 2024 → now @@
++ DevSecOps team, built from scratch
++ MCP & agentic AI security reviews, before adoption
++ mandatory scanning across 300+ repos, fixes inline in the PR
++ repo governance & threat modeling as products, not gates
+- OS-level vulnerabilities, as a whole class (200+ repos)
+- unscanned production containers
+- security review right before release
++ security review at design time
 
-- 📫 How to reach me 
-	- 	**ax.remack@gmail.com**
-	- 	[LinkedIn Profile](https://www.linkedin.com/in/axel-remack/)
+@@ [1.x] Michelin / Abicom · 2022 → 2024 @@
++ offensive security tooling shipped to production Azure
++ pentest environments as code
+- hand-built pentest setups
 
-<br/>
-
-## Favorite languages
-
-<p align="center"> 
-	<a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white" alt="java"/> </a> &nbsp;&nbsp;&nbsp;&nbsp;
-	<a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="php"/> </a> &nbsp;&nbsp;&nbsp;&nbsp;
-	<a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://img.shields.io/badge/Python-FFD43B?style=for-the-badge&logo=python&logoColor=black" alt="python"/> </a> 
-</p>
-
-<br/>
-
-<p align="center">
-	<img height="450px" src="https://user-images.githubusercontent.com/62250627/164066398-34716783-2695-471a-be67-9430198eeffb.png" />
-</p>
-
-
+@@ [0.x] school · 2017 → 2022 @@
++ MSc cybersecurity & networks (ISIMA)
++ initial commit: hello, world
+```
